@@ -5,6 +5,10 @@
 https://panpakap.github.io/assessment/assessment.html<br>
 あなたの名前を入力して、診断するボタンを押してください。
 
+## 診断結果
+
+[こちら](Results)
+
 ## サイトポリシー
 
 <p>
