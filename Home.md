@@ -2,6 +2,7 @@
 
 ## 使い方
 
+https://panpakap.github.io/assessment/assessment.html
 あなたの名前を入力して、診断するボタンを押してください。
 
 ## サイトポリシー
